@@ -1,11 +1,11 @@
-import streamlit as st
-import yfinance as yf
-import pandas as pd
-import numpy as np
-import plotly.express as px
-import plotly.graph_objects as go
-from scipy.stats import norm
-import datetime
+streamlit 
+yfinance 
+pandas
+numpy 
+plotly.express 
+plotly.graph_objects 
+scipy.stats 
+datetime
 
 # --- 1. CONFIGURATION & ASSET MAPPING ---
 NIFTY_200 = sorted(list(set([
